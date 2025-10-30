@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(244, 244, 244);
+}
+
+header {
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    padding: 1rem;
+    text-align: center;
+}
+
+nav {
+    background: rgb(85, 85, 85);
+    padding: 0.5rem;
+}
+nav ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+nav li {
+    display: inline; 
+    margin: 0 15px;
+}
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none; 
+}
+
+
+section {
+    background: rgb(255, 255, 255);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px; 
+}
+
+article {
+    background: rgb(249, 249, 249);
+    border: 1px solid rgb(221, 221, 221);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    margin-top: 20px;
+}
